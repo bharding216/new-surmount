@@ -27,7 +27,7 @@
 			"addressRegion": "TX",
 			"addressCountry": "US"
 		},
-		"knowsAbout": ["Web Development", "Mobile App Development", "Custom Software", "Business Automation", "SEO", "SaaS Development"]
+		"knowsAbout": ["Web Development", "Mobile App Development", "Custom Software", "Business Automation", "SEO", "SaaS Development", "AI Integration", "AI Automation", "Machine Learning Integration"]
 	})}</script>`}
 </svelte:head>
 
@@ -51,7 +51,7 @@
 
                     <p>
                         I'm a full-stack developer specializing in <a href="/services/web-development">custom web applications</a>, <a href="/services/mobile-apps">mobile apps</a> (iOS & Android), 
-                        internal tools, dashboards, and automation systems. I've built SaaS platforms serving 400+ users, 
+                        internal tools, dashboards, and automation systems. I also help businesses <a href="/services/ai-integration">integrate AI</a> into their existing workflows — from document processing and customer communication to data analysis and smart automation. I've built SaaS platforms serving 400+ users, 
                         real-time bidding systems, and data pipelines that transform how businesses operate. Check out my <a href="/portfolio">portfolio</a> to see examples.
                     </p>
 
@@ -156,6 +156,14 @@
                         <h4 class="mb-4 mt-3"><a href="/services/website-maintenance">Technical Support & Maintenance</a></h4>
                         <i class="fa-solid fa-wrench fa-2x"></i>
                         <p class="mt-4">Ongoing support, maintenance, and updates to keep your applications running smoothly and adapt to changing business needs.</p>                    
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-6 justify-content-center mb-4 expertise-col">
+                    <div class="text-center expertise-content">
+                        <h4 class="mb-4 mt-3"><a href="/services/ai-integration">AI Integration</a></h4>
+                        <i class="fa-solid fa-robot fa-2x"></i>
+                        <p class="mt-4">Integrate AI tools like ChatGPT, Claude, and custom models into your business workflows to automate document processing, customer communication, and data analysis.</p>
                     </div>
                 </div>
             </div>

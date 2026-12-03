@@ -1,5 +1,23 @@
 export const blogPosts = [
 	{
+		slug: 'how-to-integrate-ai-into-your-business',
+		title: 'How to Integrate AI Into Your Small Business: A Practical Guide',
+		description: 'A practical guide to integrating AI into your small business. Learn where AI makes sense, where it doesn\'t, and how to get started without wasting money on hype.',
+		date: '2026-12-01',
+		category: 'AI',
+		readTime: '10 min read',
+		keywords: ['how to integrate AI into my business', 'AI for small business', 'AI integration guide', 'AI automation for business']
+	},
+	{
+		slug: 'ai-automation-vs-traditional-automation',
+		title: 'AI Automation vs Traditional Automation: When You Need Each',
+		description: 'AI automation vs traditional automation — when does your business need AI and when is regular software enough? A clear comparison with real examples and a decision framework.',
+		date: '2026-12-03',
+		category: 'AI',
+		readTime: '9 min read',
+		keywords: ['AI automation for business', 'AI vs traditional automation', 'do I need AI', 'AI automation vs software automation']
+	},
+	{
 		slug: 'how-much-does-a-website-cost',
 		title: 'How Much Does a Website Cost in 2025? A Complete Guide for Small Businesses',
 		description: 'Find out how much a professional website costs for small businesses. From simple websites ($1,000) to custom web apps ($15,000+), we break down pricing by project type.',

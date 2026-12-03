@@ -25,6 +25,20 @@
 					</li>
 
 					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="/services" role="button" data-bs-toggle="dropdown" aria-expanded="false"
+							aria-current={$page.url.pathname.startsWith('/services') ? 'page' : undefined}>
+							Services
+						</a>
+						<ul class="dropdown-menu">
+							<li><a class="dropdown-item" href="/services/ai-integration">AI Integration</a></li>
+							<li><a class="dropdown-item" href="/services/web-development">Web Development</a></li>
+							<li><a class="dropdown-item" href="/services/mobile-apps">Mobile Apps</a></li>
+							<li><hr class="dropdown-divider"></li>
+							<li><a class="dropdown-item" href="/services">All Services</a></li>
+						</ul>
+					</li>
+
+					<li class="nav-item dropdown">
 						<a class="nav-link dropdown-toggle" href="/industries" role="button" data-bs-toggle="dropdown" aria-expanded="false"
 							aria-current={$page.url.pathname.startsWith('/industries') ? 'page' : undefined}>
 							Industries

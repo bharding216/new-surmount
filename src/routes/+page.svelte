@@ -7,7 +7,7 @@
 
 <svelte:head>
 	<title>Custom Software for Businesses That Have Outgrown Spreadsheets | Surmount</title>
-	<meta name="description" content="Surmount builds custom software that automates repetitive work, connects your systems, and gives your team one place to run the business. Built by the team behind software used by 400+ schools." />
+	<meta name="description" content="Surmount builds custom software and integrates AI to automate repetitive work, connect your systems, and give your team one place to run the business. Built by the team behind software used by 400+ schools." />
 	<link rel="canonical" href="https://getsurmount.com/" />
 	<meta property="og:title" content="Custom Software for Businesses That Have Outgrown Spreadsheets | Surmount" />
 	<meta property="og:description" content="We automate repetitive work, connect your systems, and give your team one place to run the business. Built by the team behind software used by 400+ schools." />
@@ -57,7 +57,8 @@
 				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Operational Software", "description": "Custom software that replaces spreadsheets and manual workflows" } },
 				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Childcare Software", "description": "Enrollment, waitlists, billing, and parent communications" } },
 				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Field Service Software", "description": "Scheduling, dispatch, estimates, and invoicing for trades businesses" } },
-				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional Services Software", "description": "Client portals, bidding, documents, and reporting" } }
+				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional Services Software", "description": "Client portals, bidding, documents, and reporting" } },
+				{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Integration", "description": "AI integration consulting — document processing, customer communication, data analysis, and workflow automation powered by AI" } }
 			]
 		}
 	})}</script>`}
@@ -70,7 +71,7 @@
 				<div class="col-12 col-md-6 align-items-center d-flex mb-4 px-5">
 					<div class="text-center">
 						<h1 class="pb-3">Custom Software for Businesses That Have Outgrown Spreadsheets</h1>
-						<p class="lead">We build software that automates repetitive work, connects your systems, and gives your team a single place to run the business.</p>
+						<p class="lead">We build software — and integrate AI — that automates repetitive work, connects your systems, and gives your team a single place to run the business.</p>
 						<div class="mt-4">
 							<a href="/contact"><button type="button" class="btn btn-primary">Get a Free Software Assessment</button></a>
 							<a href="https://calendly.com/brandon-surmount/intro-call" target="_blank" rel="noopener noreferrer"><button type="button" class="btn btn-outline-brand">Book a Call</button></a>
@@ -238,6 +239,16 @@
 						<h4 class="mb-4 mt-3">The workflow only you have</h4>
 						<i class="fa-solid fa-gears fa-2x"></i>
 						<p class="mt-4">If off-the-shelf software does not match how you operate, we build the missing piece around your process.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="row mb-3 px-5 px-sm-0 justify-content-center">
+				<div class="col-sm-12 col-md-4 justify-content-center gameplan-col mb-4">
+					<div class="text-center gameplan-content">
+						<h4 class="mb-4 mt-3"><a href="/services/ai-integration">AI-powered automation</a></h4>
+						<i class="fa-solid fa-robot fa-2x"></i>
+						<p class="mt-4">Layer AI into your workflows to handle document processing, customer inquiries, data analysis, and decisions that used to require a person.</p>
 					</div>
 				</div>
 			</div>

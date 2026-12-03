@@ -15,16 +15,18 @@
 		"@type": "ItemList",
 		"name": "Web Development Services",
 		"url": "https://getsurmount.com/services",
-		"numberOfItems": 8,
+		"numberOfItems": 10,
 		"itemListElement": [
-			{ "@type": "ListItem", "position": 1, "url": "https://getsurmount.com/services/web-design", "name": "Web Design" },
-			{ "@type": "ListItem", "position": 2, "url": "https://getsurmount.com/services/web-development", "name": "Web Application Development" },
-			{ "@type": "ListItem", "position": 3, "url": "https://getsurmount.com/services/mobile-apps", "name": "Mobile App Development" },
-			{ "@type": "ListItem", "position": 4, "url": "https://getsurmount.com/services/ecommerce", "name": "E-Commerce Development" },
-			{ "@type": "ListItem", "position": 5, "url": "https://getsurmount.com/services/seo", "name": "SEO Optimization" },
-			{ "@type": "ListItem", "position": 6, "url": "https://getsurmount.com/services/website-maintenance", "name": "Website Maintenance" },
-			{ "@type": "ListItem", "position": 7, "url": "https://getsurmount.com/services/speed-optimization", "name": "Website Speed Optimization" },
-			{ "@type": "ListItem", "position": 8, "url": "https://getsurmount.com/services/landing-pages", "name": "Landing Page Design" }
+			{ "@type": "ListItem", "position": 1, "url": "https://getsurmount.com/services/ai-integration", "name": "AI Integration" },
+			{ "@type": "ListItem", "position": 2, "url": "https://getsurmount.com/services/web-design", "name": "Web Design" },
+			{ "@type": "ListItem", "position": 3, "url": "https://getsurmount.com/services/web-development", "name": "Web Application Development" },
+			{ "@type": "ListItem", "position": 4, "url": "https://getsurmount.com/services/mobile-apps", "name": "Mobile App Development" },
+			{ "@type": "ListItem", "position": 5, "url": "https://getsurmount.com/services/ecommerce", "name": "E-Commerce Development" },
+			{ "@type": "ListItem", "position": 6, "url": "https://getsurmount.com/services/seo", "name": "SEO Optimization" },
+			{ "@type": "ListItem", "position": 7, "url": "https://getsurmount.com/services/website-maintenance", "name": "Website Maintenance" },
+			{ "@type": "ListItem", "position": 8, "url": "https://getsurmount.com/services/speed-optimization", "name": "Website Speed Optimization" },
+			{ "@type": "ListItem", "position": 9, "url": "https://getsurmount.com/services/landing-pages", "name": "Landing Page Design" },
+			{ "@type": "ListItem", "position": 10, "url": "https://getsurmount.com/services/website-fix", "name": "Website Fix & Troubleshooting" }
 		]
 	})}</script>`}
 </svelte:head>
@@ -39,6 +41,17 @@
 
 	<section class="py-5">
 		<div class="row">
+			<div class="col-md-6 col-lg-4 mb-4">
+				<a href="/services/ai-integration" class="service-card-link">
+					<div class="service-card">
+						<i class="fa-solid fa-robot fa-2x"></i>
+						<h3>AI Integration</h3>
+						<p>Integrate AI into your existing workflows to automate document processing, customer communication, data analysis, and repetitive decisions.</p>
+						<span class="learn-more">Learn More &rarr;</span>
+					</div>
+				</a>
+			</div>
+
 			<div class="col-md-6 col-lg-4 mb-4">
 				<a href="/services/web-design" class="service-card-link">
 					<div class="service-card">

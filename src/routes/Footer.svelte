@@ -20,6 +20,7 @@
 					<li><a href="/industries/field-services">Field Services</a></li>
 					<li><a href="/industries/professional-services">Professional Services</a></li>
 					<li><a href="/industries">All Industries</a></li>
+					<li><a href="/services/ai-integration">AI Integration</a></li>
 					<li><a href="/services">Services</a></li>
 				</ul>
 			</div>
